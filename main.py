@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 import customtkinter as ctk
 import os
 import sys

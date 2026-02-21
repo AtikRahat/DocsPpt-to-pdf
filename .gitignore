@@ -8,3 +8,5 @@ dist/
 
 *.spec.bak
 *.log
+config.bat
+node_modules
